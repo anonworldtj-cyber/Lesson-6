@@ -1,0 +1,266 @@
+$colors: (
+    color-1: #24ab70,
+    color-2: #555555,
+    color-3: #fff,
+    color-4: #000,
+    color-5: #24AB700A,
+    color-6: #FAFAFA,
+);
+$padding: (
+    p-1: 30px 80px,
+    p-2: 20px 30px,
+    p-3: 10px 20px,
+);
+$p-b: (
+    p-b1: 20px 40px,
+    p-b2: 20px 30px,
+    p-b3: 10px 20px,
+    p-b4: 10px 15px,
+);
+$sizes: (
+    s-1: 60px,
+    s-2: 24px,
+    s-3: 20px,
+    s-4: 18px,
+);
+* {
+    font-family: "Open Sans";
+}
+$displays: flex, inline-block, block, inline;
+$justifys: space-between, space-evenly, center, space-around, start;
+$aligns: start, end, center;
+@each $display in $displays {
+    .#{$display} {
+        display: $display;
+    } 
+}
+@each $justify in $justifys {
+    .#{$justify} {
+        justify-content: $justify;
+    } 
+}
+@each $align in $aligns {
+    .#{$align} {
+        align-items: $align;
+    }  
+}
+@for $i from 1 through 10 {
+    .gap-#{$i} {
+        gap: $i * 10px;
+    }
+}
+@mixin button {
+    background-color: map-get($colors, color-1 );
+    color: map-get($colors , color-3 );
+    font-size: map-get($sizes , s-3 );
+    border: none;
+    padding: map-get($p-b, p-b1);
+    border-radius: 30px;
+}
+@mixin b2 {
+    background-color: map-get($colors, color-1 );
+    color: map-get($colors , color-3 );
+    font-size: map-get($sizes , s-3 );
+    border: none;
+    border-radius: 30px;
+    padding: 10px 30px;
+}
+header {
+    padding: map-get($padding, p-1);
+    button {
+        @include button();
+    }
+    p {
+        font-size: map-get($sizes , s-3 );
+    }
+}
+.main1 {
+    background-color: map-get($colors, color-5 );
+    padding: map-get($padding, p-1);
+    height: 380px;
+    h1 {
+    font-size: map-get($sizes , s-1 );
+    }
+    p {
+        font-size: map-get($sizes , s-3 );
+        width: 60%;
+    }
+    .img1 {
+        width: 400px;
+        height: 400px;
+    }
+}
+.main2 {
+    margin: map-get($padding, p-1);
+    padding: map-get($padding, p-3);
+    background-color: map-get($colors, color-3 );
+    width: 60%;
+    position: relative;
+    top: -150px;
+    left: 100px;
+    border-radius: 60px;
+    img {
+        width: 40px;
+        height: 40px;
+    }
+    button {
+        @include button();
+        padding: map-get($p-b, p-b4 );
+        border-radius: 60px;
+    }
+}
+.main3 {
+    padding: map-get($padding, p-1);
+    .top {
+        p {
+            color: map-get($colors, color-2)
+        }
+        span {
+            background-color: map-get($colors, color-5 );
+            height: 30px;
+            color: map-get($colors, color-1 );
+            font-size: map-get($sizes , s-3 );
+            border: none;
+            align-items: center;
+            border-radius: 30px;
+            padding: 10px 30px;
+        }
+    }
+}
+.main4 {
+    padding: map-get($padding, p-1);
+    .box {
+        background-color: map-get($colors, color-5);
+        .green {
+            padding: map-get($p-b, p-b4);
+            color: map-get($colors, color-1 );
+        }
+        h2 {
+            padding: map-get($p-b, p-b4);
+        }
+        .stars {
+            padding: map-get($p-b, p-b4);
+        }
+    }
+}
+.main5 {
+    padding: map-get($padding, p-1);
+    p {
+        width: 70%;
+        font-size: map-get($sizes , s-4 );
+    }
+    button {
+        @include b2();
+    }
+    .right {
+        height: 300px;
+        flex-wrap: wrap;
+        .box {
+            padding: map-get($padding, p-2);
+            border: 1px solid #24ab70;
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+        }
+    }
+}
+.main6 {
+    margin:  map-get($padding, p-1);
+    border-radius: 20px;
+    background-color: map-get($colors, color-5);
+    .right {
+        margin-top: 80px;
+        button {
+            @include b2();
+        }
+    }
+}
+.main7 {
+    margin:  map-get($padding, p-1);
+    background-color: map-get($colors, color-5);
+    p {
+        font-size: map-get($sizes , s-4 );
+        width: 65%;
+        color: map-get($colors , color-2 );
+        margin-left: 50px;
+    }
+    span {
+        font-size: map-get($sizes , s-1);
+        color: map-get($colors , color-1);
+    }
+    .sp1 {
+        position: relative;
+        left: 50px;
+        top: 50px;
+    }
+    .sp2 {
+        position: relative;
+        left: 650px;
+        top: -40px;
+    }
+    h3 {
+        font-size: map-get($sizes , s-2 );
+        margin-left: 50px;
+        margin-top: -50px;
+    }
+}
+.main8 {
+    margin:  map-get($padding, p-1);
+    border-radius: 20px;
+    img {
+        height: 500px;
+        width: 100%;
+    }
+    button {
+        position: relative;
+        top: -450px;
+        left: 920px;
+        background: transparent;
+        color: map-get($colors, color-1);
+        font-size: 200px;
+        padding: 0;
+        border: none;
+    }
+}
+.main9 {
+    margin:  map-get($padding, p-1);
+    padding: map-get($padding , p-3);
+    background-color: map-get($colors, color-3);
+    position: relative;
+    top: -450px;
+    left: 50px;
+    width: 80%;
+    border-radius: 20px;
+    p {
+        font-size: map-get($sizes, s-3);
+        width: 70%;
+    }
+    .input {
+        input {
+        background-color: map-get($colors, color-6 );
+        padding: map-get($padding, p-3 );
+        border: none;
+        outline: none;
+        border-radius: 20px;
+        width: 250%;
+        margin-left: -120px;
+    }
+    button {
+        @include b2();
+        position: relative;
+        left: -40px;
+    }
+    }
+}
+footer {
+    padding: map-get($padding , p-1);
+    margin-top: -400px;
+    p {
+        font-size: map-get($sizes , s-4 );
+        width: 58%;
+    }
+    img {
+        width: 30px;
+        height: 30px;
+    }
+}

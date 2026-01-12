@@ -1,0 +1,322 @@
+* {
+  font-family: "Open Sans";
+}
+
+.flex {
+  display: flex;
+}
+
+.inline-block {
+  display: inline-block;
+}
+
+.block {
+  display: block;
+}
+
+.inline {
+  display: inline;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.space-evenly {
+  justify-content: space-evenly;
+}
+
+.center {
+  justify-content: center;
+}
+
+.space-around {
+  justify-content: space-around;
+}
+
+.start {
+  justify-content: start;
+}
+
+.start {
+  align-items: start;
+}
+
+.end {
+  align-items: end;
+}
+
+.center {
+  align-items: center;
+}
+
+.gap-1 {
+  gap: 10px;
+}
+
+.gap-2 {
+  gap: 20px;
+}
+
+.gap-3 {
+  gap: 30px;
+}
+
+.gap-4 {
+  gap: 40px;
+}
+
+.gap-5 {
+  gap: 50px;
+}
+
+.gap-6 {
+  gap: 60px;
+}
+
+.gap-7 {
+  gap: 70px;
+}
+
+.gap-8 {
+  gap: 80px;
+}
+
+.gap-9 {
+  gap: 90px;
+}
+
+.gap-10 {
+  gap: 100px;
+}
+
+header {
+  padding: 30px 80px;
+}
+header button {
+  background-color: #24ab70;
+  color: #fff;
+  font-size: 20px;
+  border: none;
+  padding: 20px 40px;
+  border-radius: 30px;
+}
+header p {
+  font-size: 20px;
+}
+
+.main1 {
+  background-color: rgba(36, 171, 112, 0.0392156863);
+  padding: 30px 80px;
+  height: 380px;
+}
+.main1 h1 {
+  font-size: 60px;
+}
+.main1 p {
+  font-size: 20px;
+  width: 60%;
+}
+.main1 .img1 {
+  width: 400px;
+  height: 400px;
+}
+
+.main2 {
+  margin: 30px 80px;
+  padding: 10px 20px;
+  background-color: #fff;
+  width: 60%;
+  position: relative;
+  top: -150px;
+  left: 100px;
+  border-radius: 60px;
+}
+.main2 img {
+  width: 40px;
+  height: 40px;
+}
+.main2 button {
+  background-color: #24ab70;
+  color: #fff;
+  font-size: 20px;
+  border: none;
+  padding: 20px 40px;
+  border-radius: 30px;
+  padding: 10px 15px;
+  border-radius: 60px;
+}
+
+.main3 {
+  padding: 30px 80px;
+}
+.main3 .top p {
+  color: #555555;
+}
+.main3 .top span {
+  background-color: rgba(36, 171, 112, 0.0392156863);
+  height: 30px;
+  color: #24ab70;
+  font-size: 20px;
+  border: none;
+  align-items: center;
+  border-radius: 30px;
+  padding: 10px 30px;
+}
+
+.main4 {
+  padding: 30px 80px;
+}
+.main4 .box {
+  background-color: rgba(36, 171, 112, 0.0392156863);
+}
+.main4 .box .green {
+  padding: 10px 15px;
+  color: #24ab70;
+}
+.main4 .box h2 {
+  padding: 10px 15px;
+}
+.main4 .box .stars {
+  padding: 10px 15px;
+}
+
+.main5 {
+  padding: 30px 80px;
+}
+.main5 p {
+  width: 70%;
+  font-size: 18px;
+}
+.main5 button {
+  background-color: #24ab70;
+  color: #fff;
+  font-size: 20px;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 30px;
+}
+.main5 .right {
+  height: 300px;
+  flex-wrap: wrap;
+}
+.main5 .right .box {
+  padding: 20px 30px;
+  border: 1px solid #24ab70;
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+}
+
+.main6 {
+  margin: 30px 80px;
+  border-radius: 20px;
+  background-color: rgba(36, 171, 112, 0.0392156863);
+}
+.main6 .right {
+  margin-top: 80px;
+}
+.main6 .right button {
+  background-color: #24ab70;
+  color: #fff;
+  font-size: 20px;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 30px;
+}
+
+.main7 {
+  margin: 30px 80px;
+  background-color: rgba(36, 171, 112, 0.0392156863);
+}
+.main7 p {
+  font-size: 18px;
+  width: 65%;
+  color: #555555;
+  margin-left: 50px;
+}
+.main7 span {
+  font-size: 60px;
+  color: #24ab70;
+}
+.main7 .sp1 {
+  position: relative;
+  left: 50px;
+  top: 50px;
+}
+.main7 .sp2 {
+  position: relative;
+  left: 650px;
+  top: -40px;
+}
+.main7 h3 {
+  font-size: 24px;
+  margin-left: 50px;
+  margin-top: -50px;
+}
+
+.main8 {
+  margin: 30px 80px;
+  border-radius: 20px;
+}
+.main8 img {
+  height: 500px;
+  width: 100%;
+}
+.main8 button {
+  position: relative;
+  top: -450px;
+  left: 920px;
+  background: transparent;
+  color: #24ab70;
+  font-size: 200px;
+  padding: 0;
+  border: none;
+}
+
+.main9 {
+  margin: 30px 80px;
+  padding: 10px 20px;
+  background-color: #fff;
+  position: relative;
+  top: -450px;
+  left: 50px;
+  width: 80%;
+  border-radius: 20px;
+}
+.main9 p {
+  font-size: 20px;
+  width: 70%;
+}
+.main9 .input input {
+  background-color: #FAFAFA;
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  width: 250%;
+  margin-left: -120px;
+}
+.main9 .input button {
+  background-color: #24ab70;
+  color: #fff;
+  font-size: 20px;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 30px;
+  position: relative;
+  left: -40px;
+}
+
+footer {
+  padding: 30px 80px;
+  margin-top: -400px;
+}
+footer p {
+  font-size: 18px;
+  width: 58%;
+}
+footer img {
+  width: 30px;
+  height: 30px;
+}/*# sourceMappingURL=style.css.map */
